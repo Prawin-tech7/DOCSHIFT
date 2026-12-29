@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f3">
+  <meta name="description" content="Convert PDF to Word and Word to PDF with DocShift. Fast, simple document conversion.">
+  <title>DocShift — Document Studio</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="DocShift home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 36 36" fill="none"><path d="M8 4.5h13l8 8V31H8V4.5Z" stroke="currentColor" stroke-width="2"/><path d="M21 5v8h8M12 19h12M12 23h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M13 28h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-copy"><strong>DOCSHIFT</strong><small>DOCUMENT CONVERSION</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Document converters">
+      <a href="#pdf-to-word" data-jump-to="pdf-to-word">PDF to Word</a>
+      <a href="#word-to-pdf" data-jump-to="word-to-pdf">Word to PDF</a>
+    </nav>
+    <a class="nav-feedback" href="#feedback">Share feedback <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="status-pulse"></span> PROFESSIONAL DOCUMENT CONVERSION</span>
+        <h1>Convert documents<br><span>with confidence.</span></h1>
+        <p>Convert PDFs into editable Word documents or export DOCX files as PDFs through a straightforward, dependable workflow.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#pdf-to-word" data-jump-to="pdf-to-word">Explore converters <span aria-hidden="true">↓</span></a>
+          <span class="hero-assurance"><span class="assurance-check">✓</span> Temporary files removed after download</span>
+        </div>
+        <div class="hero-facts">
+          <span><b>02</b> conversion tools</span>
+          <i></i>
+          <span><b>20 MB</b> max file size</span>
+          <i></i>
+          <span><b>Private</b> temporary processing</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="PDF and Word documents being converted">
+        <div class="visual-orbit orbit-a"></div>
+        <div class="visual-orbit orbit-b"></div>
+        <div class="visual-panel">
+          <div class="visual-panel-head"><span class="window-dots"><i></i><i></i><i></i></span><span>DOCSHIFT WORKSPACE</span><span class="ready-tag"><i></i> Ready</span></div>
+          <div class="visual-documents">
+            <div class="mini-document pdf-document"><span class="doc-label">PDF</span><b></b><i></i><i></i><i></i><span class="doc-foot">fixed layout</span></div>
+            <div class="visual-transfer" aria-hidden="true"><span>↗</span><i></i></div>
+            <div class="mini-document word-document"><span class="doc-label">DOCX</span><b></b><i></i><i></i><i></i><span class="doc-foot">editable file</span></div>
+          </div>
+          <div class="visual-panel-foot">          <span>Two document formats. One reliable workflow.</span><span class="visual-spark">✦</span></div>
+        </div>
+        <div class="floating-note note-top"><span class="note-icon blue-note">↗</span><span><b>PDF to Word</b><small>Editable documents</small></span></div>
+        <div class="floating-note note-bottom"><span class="note-icon violet-note">↙</span><span><b>Word to PDF</b><small>Ready to share</small></span></div>
+      </div>
+    </section>
+
+    <section class="converter-section" id="converters">
+      <div class="section-heading">
+        <div><span class="section-kicker">CHOOSE A WORKFLOW</span><h2>Which way are we going?</h2><p>Select a converter. You can switch direction any time.</p></div>
+        <span class="availability"><i></i> Both tools ready</span>
+      </div>
+
+      <div class="converter-grid">
+        <article class="converter-card pdf-card" id="pdf-to-word" data-converter="pdf-to-word" tabindex="-1">
+          <div class="card-heading">
+            <div class="file-icon pdf-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M12 5h16l10 10v27H12V5Z" fill="white" stroke="currentColor" stroke-width="2"/><path d="M28 5v11h10" stroke="currentColor" stroke-width="2"/><rect x="7" y="24" width="31" height="13" rx="3" fill="currentColor"/><path d="M12 33v-5h2.5a1.5 1.5 0 0 1 0 3H12m8 2v-5h1.4a2.5 2.5 0 0 1 0 5H20m8-5h-3v5m0-2.5h2.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <span class="card-index">01 / 02</span>
+          </div>
+          <div class="card-title-row"><h3>PDF <span>→</span> Word</h3><span class="format-pill pdf-pill">PDF&nbsp; → &nbsp;DOCX</span></div>
+          <p class="card-description">Convert selectable PDF text into an editable Word document for further work.</p>
+          <label class="drop-zone" tabindex="0" role="button" aria-label="Choose a PDF file or drag and drop it here">
+            <input class="file-input" type="file" accept=".pdf,application/pdf">
+            <span class="upload-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 16V4m0 0L7 9m5-5 5 5M5 15v4h14v-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="drop-copy"><strong>Drop a PDF here</strong><small>or <span>browse your files</span> · Up to 20 MB</small></span>
+            <span class="file-info" aria-live="polite"></span>
+          </label>
+          <div class="selected-file" hidden><span class="selected-file-icon">PDF</span><span class="selected-file-name"></span><span class="selected-file-size"></span></div>
+          <button class="convert-button pdf-button" type="button" disabled><span class="button-label">Convert to Word</span><span class="button-loader" aria-hidden="true"></span><svg class="button-arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a class="download-button" hidden><span>Download Word document</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 13v3h12v-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <button class="reset-button" type="button" hidden>Choose another file</button>
+          <section class="conversion-progress" hidden>
+            <div class="progress-heading"><span class="progress-stage" role="status" aria-live="polite">Ready to upload</span><strong class="progress-percent">0%</strong></div>
+            <div class="progress-track" role="progressbar" aria-label="File upload progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="progress-fill"></span></div>
+            <div class="progress-metrics"><span><small>PHASE</small><b class="metric-phase">Waiting</b></span><span><small>UPLOADED</small><b class="metric-uploaded">0%</b></span><span><small>UPLOAD SPEED</small><b class="metric-speed">—</b></span><span><small>EST. REMAINING</small><b class="metric-eta">—</b></span></div>
+            <p class="progress-hint">Upload speed is measured from your browser. Server conversion progress is reported as a separate phase.</p>
+          </section>
+          <p class="card-footnote"><span>i</span> Scanned PDFs need OCR, which isn’t included.</p>
+        </article>
+
+        <article class="converter-card word-card" id="word-to-pdf" data-converter="word-to-pdf" tabindex="-1">
+          <div class="card-heading">
+            <div class="file-icon word-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M12 5h16l10 10v27H12V5Z" fill="white" stroke="currentColor" stroke-width="2"/><path d="M28 5v11h10" stroke="currentColor" stroke-width="2"/><rect x="7" y="24" width="31" height="13" rx="3" fill="currentColor"/><path d="m11 28 1.2 5h1.2l1.2-3.3 1.2 3.3H17l1.2-5m3 5v-5h1.4a2.5 2.5 0 0 1 0 5h-1.4m7-5h-3v5m0-2.5h2.5" stroke="white" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <span class="card-index">02 / 02</span>
+          </div>
+          <div class="card-title-row"><h3>Word <span>→</span> PDF</h3><span class="format-pill word-pill">DOCX&nbsp; → &nbsp;PDF</span></div>
+          <p class="card-description">Create a shareable PDF from your Word document while retaining its layout.</p>
+          <label class="drop-zone" tabindex="0" role="button" aria-label="Choose a Word file or drag and drop it here">
+            <input class="file-input" type="file" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+            <span class="upload-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 16V4m0 0L7 9m5-5 5 5M5 15v4h14v-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="drop-copy"><strong>Drop a Word file here</strong><small>or <span>browse your files</span> · Up to 20 MB</small></span>
+            <span class="file-info" aria-live="polite"></span>
+          </label>
+          <div class="selected-file" hidden><span class="selected-file-icon">DOCX</span><span class="selected-file-name"></span><span class="selected-file-size"></span></div>
+          <button class="convert-button word-button" type="button" disabled><span class="button-label">Convert to PDF</span><span class="button-loader" aria-hidden="true"></span><svg class="button-arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a class="download-button" hidden><span>Download PDF</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 13v3h12v-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <button class="reset-button" type="button" hidden>Choose another file</button>
+          <section class="conversion-progress" hidden>
+            <div class="progress-heading"><span class="progress-stage" role="status" aria-live="polite">Ready to upload</span><strong class="progress-percent">0%</strong></div>
+            <div class="progress-track" role="progressbar" aria-label="File upload progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="progress-fill"></span></div>
+            <div class="progress-metrics"><span><small>PHASE</small><b class="metric-phase">Waiting</b></span><span><small>UPLOADED</small><b class="metric-uploaded">0%</b></span><span><small>UPLOAD SPEED</small><b class="metric-speed">—</b></span><span><small>EST. REMAINING</small><b class="metric-eta">—</b></span></div>
+            <p class="progress-hint">Upload speed is measured from your browser. Server conversion progress is reported as a separate phase.</p>
+          </section>
+          <p class="card-footnote"><span>i</span> DOCX to PDF requires LibreOffice on the server.</p>
+        </article>
+      </div>
+      <p class="privacy-note"><span class="lock-icon" aria-hidden="true">⌑</span> Temporary conversion files are removed after the download response is sent.</p>
+    </section>
+
+    <section class="steps-section" id="how-it-works" aria-label="How DocShift works">
+      <div class="steps-heading"><span class="section-kicker">A STRAIGHTFORWARD PROCESS</span><h2>Three clear steps.</h2><p>Select a document, monitor its transfer, and download the converted file.</p></div>
+      <div class="steps">
+        <article class="step"><span class="step-number">01</span><span class="step-icon">↥</span><div><h3>Choose a file</h3><p>Browse or drop in your PDF or Word document.</p></div></article>
+        <span class="step-connector" aria-hidden="true"></span>
+        <article class="step"><span class="step-number">02</span><span class="step-icon step-icon-purple">⇄</span><div><h3>Monitor progress</h3><p>Review upload progress, measured speed, and conversion status.</p></div></article>
+        <span class="step-connector" aria-hidden="true"></span>
+        <article class="step"><span class="step-number">03</span><span class="step-icon step-icon-green">↓</span><div><h3>Download &amp; go</h3><p>Save your converted document and get back to work.</p></div></article>
+      </div>
+    </section>
+
+    <section class="feedback-section" id="feedback">
+      <div class="feedback-copy"><span class="section-kicker">HELP US MAKE DOCSHIFT BETTER</span><h2>Have a thought to share?</h2><p>Send a suggestion or report a rough edge. Feedback is saved locally with your display name and the time it was sent.</p><span class="feedback-privacy">Please don’t include passwords or sensitive document details.</span></div>
+      <form class="feedback-form">
+        <label for="feedback-name">Your name</label>
+        <input id="feedback-name" name="name" type="text" maxlength="60" autocomplete="name" placeholder="How should we refer to you?" required>
+        <label for="feedback-message">Your feedback</label>
+        <textarea id="feedback-message" name="message" rows="4" maxlength="1000" placeholder="Tell us what worked or what we could improve…" required></textarea>
+        <div class="feedback-form-foot"><span class="feedback-status" role="status" aria-live="polite">Up to 1,000 characters</span><button class="feedback-button" type="submit">Send feedback <span aria-hidden="true">↗</span></button></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M8 4.5h13l8 8V31H8V4.5Z" stroke="currentColor" stroke-width="2"/><path d="M21 5v8h8M12 19h12M12 23h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="brand-copy"><strong>DOCSHIFT</strong><small>DOCUMENT CONVERSION</small></span></a><span>Reliable document conversion.</span><span>© 2026 DocShift</span></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
